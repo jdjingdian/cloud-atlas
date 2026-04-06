@@ -1,0 +1,10 @@
+{
+  "name": "cloud-atlas-workspace",
+  "private": true,
+  "version": "0.1.0",
+  "scripts": {
+    "test:web": "cd apps/web && node --test tests/**/*.test.mjs",
+    "test:api": "cd apps/api && go test ./..."
+  }
+}
+
